@@ -1,0 +1,7 @@
+*.vcd
+*.log
+*.wlf
+transcript
+work/
+simv*
+csrc/
