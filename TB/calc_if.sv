@@ -81,3 +81,4 @@ property p_logic_no_ovf_c;
   ( (curr_state == 2'b11) && (save) && (!flag_ack) && ( (reg_op == 2'b10) || (reg_op == 2'b11) ) ) |=> ( !flag_c && !flag_o );
   //nếu trạng thái đang là ST4 và save được tích cực cũng như flag_ack chưa được tích tực >>> tức là thỏa mản các điều kiện để thực hiện phép toán 
   //và phép tính được chọn thực thi là and hoặc là or thì cờ carry và cờ overflow phải là 0 thì  ( !flag_c && !flag_o ) mới trả về 1, ngược lại là 0
+   endinterface 
