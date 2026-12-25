@@ -24,6 +24,6 @@ endfunction
 constraint ctrl { next dist {1 := 70, 0 := 30};
   save dist {1 := 70, 0 := 30};
   read_en dist {1 := 30, 0 := 70};
-  a_in dist { 0:=15, 7:=15, 8:=15, 15:=15, [1:6]:/20, [9:14]:/20}; // tổng xác xuất vẫn phải là 100% phải không?
+  a_in dist { 0:=15, 7:=15, 8:=15, 15:=15, [1:6]:/20, [9:14]:/20}; 
   b_in dist { 0:=15, 7:=15, 8:=15, 15:=15, [1:6]:/20, [9:14]:/20};}  
 endclass
