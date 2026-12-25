@@ -52,8 +52,7 @@ property p_fifo_mutex;
 endproperty 
  a_fifo_mutex : assert property (p_fifo_mutex) // nếu p_fifo_mutex = 1 : tức đúng là nó khác ( fifo_full && fifo_empty )
  else $error("[SVA fail] fifo vừa empty vừa full at the same time"); // nếu 2 thằng đó cùng tích cực thì báo lỗi
-//$error thì nó đâu có dừng luồng chương trình giống $fatal nếu sai phải không
-//tui nhớ là bạn để nó sẽ giúp tăng cái fail_count
+
 
 // ta có là |=> thì nếu vế trái đúng thì vế phải phải đúng ở cạnh lên tiếp theo
 // $past(sig) : trạng thái của tín hiệu ở quá khứ, cụ thể là chu kỳ trước đó
