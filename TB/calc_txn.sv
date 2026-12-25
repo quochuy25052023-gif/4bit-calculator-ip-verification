@@ -19,7 +19,7 @@ function void display(string tag = "TXN" );
   $display("current state = %0b | result=%0d | hist_data=%0d", curr_state,result,hist_data);
 endfunction
 
-  constraint ctrl_rst { rst_n dist {1 := 99, 0 := 1};}// xác xuất rst được tích cực mức thấp là 5%
+  constraint ctrl_rst { rst_n dist {1 := 99, 0 := 1};}// xác xuất rst được tích cực mức thấp là 1%
 
 constraint ctrl { next dist {1 := 70, 0 := 30};
   save dist {1 := 70, 0 := 30};
