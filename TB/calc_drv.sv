@@ -29,5 +29,6 @@ class calc_drv#(parameter DATA_WIDTH = 4 );
  vif.drv_cb.read_en <= txn.read_en;
  vif.drv_cb.a_in <= txn.a_in;
  vif.drv_cb.b_in <= txn.b_in;
- vif.drv_c
+ vif.drv_cb.op_in <= txn.op_in;
+  endtask 
 endclass
